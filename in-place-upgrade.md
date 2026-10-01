@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026, 2026
-lastupdated: "2026-08-21"
+lastupdated: "2026-10-01"
 
 subcollection: watson-assistant
 
@@ -13,7 +13,7 @@ subcollection: watson-assistant
 # Upgrading to agents with an in-place upgrade
 {: #in-place-upgrade}
 
-Use this guide to understand how an eligible watsonx Assistant instance is upgraded to watsonx Orchestrate. The upgrade adds the agent-building capabilities of watsonx Orchestrate to your existing instance. Your conversational AI assets, including assistants, dialog flows, and actions, remain in place and continue to operate without disruption.
+Use this guide to understand how an eligible watsonx Assistant instance is upgraded to [watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate). The upgrade adds the agent-building capabilities of watsonx Orchestrate to your existing instance. Your conversational AI assets, including assistants, dialog flows, and actions, remain in place and continue to operate without disruption.
 
 ## Before you begin
 {: #in-place-upgrade-before-you-begin}
@@ -62,6 +62,9 @@ After the upgrade, access Assistant builder directly from within watsonx Orchest
 1. In the watsonx Orchestrate interface, click the menu icon in the navigation menu.
 
 1. Click **Assistant builder** to open your existing assistants.
+
+
+For more information, see [Building assistants in Assistant builder](https://www.ibm.com/docs/en/watsonx/watson-orchestrate/base?topic=building-assistants).
 
 ## What remains in place after the upgrade
 {: #in-place-upgrade-what-remains}
