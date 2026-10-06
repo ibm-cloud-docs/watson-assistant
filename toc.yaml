@@ -71,6 +71,7 @@ toc:
               - upload-download-actions.md
               - filter-actions.md
               - collections.md
+              - retrain-the-model-in-action.md
           - call-extension.md
           - change-topic.md
           - handle-errors.md
