@@ -2,7 +2,7 @@
 
 copyright:
   years: 2024, 2026
-lastupdated: "2026-06-18"
+lastupdated: "2026-10-30"
 
 subcollection: watson-assistant
 
@@ -30,6 +30,8 @@ The following table shows the latest version of the web chat integration that is
 
 | {{site.data.keyword.conversationshort}} for {{site.data.keyword.IBM_notm}} Software Hub version | Latest web chat version available |
 |----------------|----------------|
+| 5.4.0 Patch 8| [8.12.4](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.12.4) |
+| 5.4.0 Patch 5| [8.12.4](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.12.4) |
 | 5.4.0 | [8.12.4](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.12.4) |
 | 5.3.1 Patch 5 | [8.12.2](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.12.2) |
 | 5.3.1 Patch 2 | [8.12.2](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.12.2) |
@@ -43,6 +45,24 @@ The following table shows the latest version of the web chat integration that is
 | 5.1.1 | [8.5.1](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.5.1) |
 | 5.1.0 | [8.3.2](/docs/watson-assistant?topic=watson-assistant-release-notes-chat#8.3.2) |
 {: caption="Web chat versions in {{site.data.keyword.conversationshort}} for {{site.data.keyword.IBM_notm}}  Software Hub" caption-side="top"}
+
+## 5.4.0 Patch 8 release, 19 October 2026
+{: #assistant-hub-oct192026}
+{: release-note}
+
+Deprecated features in this patch
+: This patch deprecates the following features:
+
+watsonx Assistant service not available from Version 6.0.0
+watsonx Assistant service will be removed in IBM Software Hub Version 6.0.0. Migrate to Assistant builder of watsonx™ Orchestrate to experience the same functionality. For migrating standalone watsonx Assistant data to Assistant builder, contact [IBM Support](https://www.ibm.com/mysupport/s/topic/0TO50000000IYkUGAW/cloud-pak-for-data?language=en_US).
+
+
+## 5.4.0 Patch 5 release, 20 August 2026
+{: #assistant-hub-aug202026}
+{: release-note}
+
+New features  
+: No new features or updates.
 
 ## 5.4.0 release, 17 June 2026
 {: #assistant-hub-jun172026}
