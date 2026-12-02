@@ -272,6 +272,14 @@ toc:
           - record-caller-utterance.md
           - dialog-webhooks.md
       - topicgroup:
+          label: Upgrade from watsonx Assistant
+          topics:
+          - topic: migrate-overview.md
+            navtitle: Upgrade overview
+          - in-place-upgrade.md
+          - modernizing.md
+          - upgrade-faq.md
+      - topicgroup:
           label: Building your assistant with dialog
           topics:
           - dialog-add.md

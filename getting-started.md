@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2015, 2025
-lastupdated: "2025-01-22"
+  years: 2015, 2026
+lastupdated: "2026-12-02"
 
 subcollection: watson-assistant
 
@@ -15,6 +15,9 @@ subcollection: watson-assistant
 {: #getting-started}
 
 {{site.data.keyword.conversationfull}}, which focuses on **actions** to build customer conversations, is simple enough for *anyone* to build a virtual assistant. Building, testing, publishing, and analyzing your assistant are all done in one simple and intuitive interface.
+
+If your watsonx Assistant instance is eligible for in-place upgrade, opening the instance page in IBM Cloud automatically upgrades it to [watsonx Orchestrate](https://www.ibm.com/products/watsonx-orchestrate). No manual action is required to start the upgrade. For more information, see [Upgrading to agents with an in-place upgrade](/docs/watson-assistant?topic=watson-assistant-in-place-upgrade).
+{: note}
 
 - The new assistant **architecture** enables simple navigation to specific parts of your assistant.
 
